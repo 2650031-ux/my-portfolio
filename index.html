@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Learning Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 20px;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        .highlight {
+            background-color: yellow;
+            padding: 5px;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: lightblue;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Student Learning Profile</h1>
+
+    <h2>About Me</h2>
+    <p>
+        My name is Ahmed. I am a student who enjoys learning
+        new things and improving my knowledge and skills.
+    </p>
+
+    <p>
+        My goal is to become a successful person through
+        hard work, dedication, and regular study.
+    </p>
+
+    <h2>My Learning Interests</h2>
+
+    <h3>Favorite Subjects (Ordered List)</h3>
+    <ol>
+        <li>Computer Science</li>
+        <li>Mathematics</li>
+        <li>English</li>
+        <li>Science</li>
+    </ol>
+
+    <h3>My Hobbies (Unordered List)</h3>
+    <ul>
+        <li>Reading Books</li>
+        <li>Playing Cricket</li>
+        <li>Using Computers</li>
+        <li>Learning Programming</li>
+    </ul>
+
+    <h2>Weekly Study Timetable</h2>
+
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>Subject</th>
+            <th>Study Time</th>
+        </tr>
+
+        <tr>
+            <td>Monday</td>
+            <td>Computer Science</td>
+            <td>4:00 PM - 5:00 PM</td>
+        </tr>
+
+        <tr>
+            <td>Tuesday</td>
+            <td>Mathematics</td>
+            <td>4:00 PM - 5:00 PM</td>
+        </tr>
+
+        <tr>
+            <td>Wednesday</td>
+            <td>English</td>
+            <td>4:00 PM - 5:00 PM</td>
+        </tr>
+
+        <tr>
+            <td>Thursday</td>
+            <td>Science</td>
+            <td>4:00 PM - 5:00 PM</td>
+        </tr>
+
+        <tr>
+            <td>Friday</td>
+            <td>Computer Science</td>
+            <td>4:00 PM - 5:00 PM</td>
+        </tr>
+
+    </table>
+
+    <h2>Important Information</h2>
+
+    <p class="highlight">
+        Regular study, time management, and hard work
+        are the keys to success!
+    </p>
+
+</div>
+<form id="regform" action="#" method="post" target="_self"
+        autocomplete="on">
+ 
+    <fieldset>
+      <legend>Personal Information</legend>
+ 
+      <p><label for="fname">Full Name:</label><br>
+      <input type="text" id="fname" name="fullname" placeholder="Enter your name"
+             maxlength="40" size="30" required autofocus></p>
+ 
+      <p><label for="email">Email:</label><br>
+      <input type="email" id="email" name="email"
+             placeholder="name@example.com" required></p>
+ 
+      <p><label for="pwd">Password (use a dummy password):</label><br>
+      <input type="password" id="pwd" name="password" minlength="6" required></p>
+ 
+      <p><label for="phone">Phone Number (11 digits):</label><br>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{11}"
+             placeholder="03001234567"></p>
+ 
+      <p><label for="age">Age:</label><br>
+      <input type="number" id="age" name="age" min="16" max="60" value="18"></p>
+ 
+      <p><label for="dob">Date of Birth:</label><br>
+      <input type="date" id="dob" name="dob"></p>
+ 
+      <p>Gender:<br>
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label></p>
+    </fieldset>
+ 
+    <fieldset>
+      <legend>Academic Information</legend>
+ 
+      <p><label for="inst">Institute (read-only):</label><br>
+      <input type="text" id="inst" name="institute"
+             value="Air University, Bahu Campus" size="30" readonly></p>
+ 
+      <p><label for="sid">Student ID (disabled):</label><br>
+      <input type="text" id="sid" name="studentid"
+             value="Assigned later" disabled></p>
+ 
+      <p><label for="program">Program:</label><br>
+      <select id="program" name="program">
+        <option value="cs">Computer Science</option>
+        <option value="cys">Cyber Security</option>
+        <option value="ai">Artificial Intelligence</option>
+      </select></p>
+ 
+      <p><label for="city">City:</label><br>
+      <input list="cities" id="city" name="city">
+      <datalist id="cities">
+        <option value="Shorkot">
+        <option value="Multan">
+        <option value="Lahore">
+        <option value="Faisalabad">
+      </datalist></p>
+ 
+      <p>Interests:<br>
+      <input type="checkbox" id="web" name="interest" value="web">
+      <label for="web">Web Development</label><br>
+      <input type="checkbox" id="db" name="interest" value="database">
+      <label for="db">Databases</label><br>
+      <input type="checkbox" id="net" name="interest" value="network">
+      <label for="net">Networking</label></p>
+ 
+      <p><label for="colour">Favourite Colour:</label>
+      <input type="color" id="colour" name="colour" value="#891537"></p>
+ 
+      <p><label for="skill">Comfort with HTML (1 to 10):</label>
+      <input type="range" id="skill" name="skill" min="1" max="10"></p>
+ 
+      <p><label for="photo">Upload Photo:</label>
+      <input type="file" id="photo" name="photo" accept="image/*"></p>
+ 
+      <p><label for="msg">Comments:</label><br>
+      <textarea id="msg" name="comments" rows="4" cols="40"
+                placeholder="Write your comments here"></textarea></p>
+    </fieldset>
+ 
+    <p>
+      <input type="submit" value="Register" formenctype="multipart/form-data">
+      <input type="submit" value="Preview in New Tab" formaction="#"
+             formmethod="get" formtarget="_blank">
+      <input type="submit" value="Save Draft" formnovalidate>
+      <input type="reset" value="Clear Form">
+    </p>
+  </form>
+
+ <h3>An SVG Graphic</h3>
+  <svg width="300" height="180">
+    <rect width="300" height="180" fill="skyblue" />
+    <circle cx="240" cy="40" r="25" fill="gold" />
+    <rect x="80" y="90" width="100" height="70" fill="sandybrown" />
+    <polygon points="70,90 130,40 190,90" fill="firebrick" />
+    <rect x="115" y="120" width="30" height="40" fill="saddlebrown" />
+    <line x1="0" y1="165" x2="300" y2="165" stroke="green" stroke-width="10" />
+    <text x="10" y="25" font-size="16" fill="black">My Home</text>
+  </svg>
+
+  <h2>My Media</h2>
+  <h3>Audio</h3>
+  <audio controls>
+    <source src="media/sound.mp4" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+ 
+  <h3>Video</h3>
+  <video width="400" controls>
+    <source src="media/video.mp4" type="video/mp4">
+    Your browser does not support the video element.
+  </video>
+  
+</body>
+</html>
